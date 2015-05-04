@@ -37,6 +37,8 @@ Vítejte na CZSK-Wiki!
 
 [http://www.opensat4all.com/forums/tutorials/article/15-dreambox-enigma2-busybox-telnet-commands/](http://www.opensat4all.com/forums/tutorials/article/15-dreambox-enigma2-busybox-telnet-commands/)
 
+[http://poli.cs.vsb.cz/edu/osy/down/prikazy.pdf](http://poli.cs.vsb.cz/edu/osy/down/prikazy.pdf)
+
 **NewCS**
 
 [Historie NewCS](http://www.sat4fun.co.uk/archive/index.php/f-147.html)
