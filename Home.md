@@ -33,6 +33,10 @@ Vítejte na CZSK-Wiki!
 
 [Illustrated guide how to spot a bad peer card faker pay server](http://www.satsupreme.com/showthread.php/204833-Illustrated-guide-how-to-spot-a-bad-peer-card-faker-pay-server!)
 
+**BusyBox**
+
+[http://www.opensat4all.com/forums/tutorials/article/15-dreambox-enigma2-busybox-telnet-commands/](http://www.opensat4all.com/forums/tutorials/article/15-dreambox-enigma2-busybox-telnet-commands/)
+
 **NewCS**
 
 [Historie NewCS](http://www.sat4fun.co.uk/archive/index.php/f-147.html)
