@@ -53,6 +53,8 @@ Vítejte na CZSK-Wiki!
 
 [Remove unwanted Card's / Caid's from yout cline Shares cccam Server ](http://linuxsat-support.com/showthread.php?t=14456)
 
+[YAPS for CSstudio and CCcamPHPInfo ](http://linuxsat-support.com/showthread.php?t=766)
+
 
 **BusyBox**
 
