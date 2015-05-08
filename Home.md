@@ -51,6 +51,8 @@ Vítejte na CZSK-Wiki!
 
 [How can I check a client local card that is what he said ?](http://www.cam-sats.com/cccam/2371.htm)
 
+[Remove unwanted Card's / Caid's from yout cline Shares cccam Server ](http://linuxsat-support.com/showthread.php?t=14456)
+
 
 **BusyBox**
 
