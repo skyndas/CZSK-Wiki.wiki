@@ -33,6 +33,25 @@ Vítejte na CZSK-Wiki!
 
 [Illustrated guide how to spot a bad peer card faker pay server](http://www.satsupreme.com/showthread.php/204833-Illustrated-guide-how-to-spot-a-bad-peer-card-faker-pay-server!)
 
+**CCcam**
+
+[Popis F:line](http://www.cam-sats.com/cccam/2373.htm)
+
+[How to add expiry date for any F line](http://www.cam-sats.com/cccam/2363.htm)
+
+[What other settings i can put in C: line ?](http://www.cam-sats.com/cccam/2372.htm)
+
+[How do I block certain cards ?](http://www.cam-sats.com/cccam/2374.htm)
+
+[How can i limit the number of reshares of my card ?](http://www.cam-sats.com/cccam/2369.htm)
+
+[CCCAM INSTALLATION AND SETUP (C line and F line) – Step by Step ](http://www.cam-sats.com/cccam/835.htm)
+
+[How to improve Cccam performance by controlling extra reshares ](http://www.cam-sats.com/cccam/2457.htm)
+
+[How can I check a client local card that is what he said ?](http://www.cam-sats.com/cccam/2371.htm)
+
+
 **BusyBox**
 
 [http://www.opensat4all.com/forums/tutorials/article/15-dreambox-enigma2-busybox-telnet-commands/](http://www.opensat4all.com/forums/tutorials/article/15-dreambox-enigma2-busybox-telnet-commands/)
