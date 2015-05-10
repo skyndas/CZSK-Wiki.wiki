@@ -55,6 +55,17 @@ Vítejte na CZSK-Wiki!
 
 [YAPS for CSstudio and CCcamPHPInfo ](http://linuxsat-support.com/showthread.php?t=766)
 
+[http://www.zebradem.com/wiki/index.php?title=CCcam#F:_-Line](http://www.zebradem.com/wiki/index.php?title=CCcam#F:_-Line)
+
+[http://www.zebradem.com/wiki/index.php?title=Howto_Cardsharing_mit_CCcam](http://www.zebradem.com/wiki/index.php?title=Howto_Cardsharing_mit_CCcam)
+
+[http://geosharing.info/forum/f88/i7.html](http://geosharing.info/forum/f88/i7.html)
+
+[http://www.xoninet.com/forumdisplay.php?f=81&s=c7dfd14152672572235e658848629d99](http://www.xoninet.com/forumdisplay.php?f=81&s=c7dfd14152672572235e658848629d99)
+
+[http://www.cam-sats.com/cccam/3354.htm](http://www.cam-sats.com/cccam/3354.htm)
+
+[http://geosharing.info/forum/f88/beginners-guide-successful-cardsharing-9748.html](http://geosharing.info/forum/f88/beginners-guide-successful-cardsharing-9748.html)
 
 **BusyBox**
 
