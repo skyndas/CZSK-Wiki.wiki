@@ -96,3 +96,9 @@ Vítejte na CZSK-Wiki!
 
 [Black Hole](http://www.tunisia-dreambox.info/vuplus/cams/Cam-BlackHole/)
 
+[VTI](http://www.tunisia-dreambox.info/vuplus/cams/Cam-VTI/)
+
+[ViX](http://www.tunisia-dreambox.info/vuplus/cams/Cam-VIX/)
+
+[Newnigma2](http://tunisia-dreambox.info/dreambox-e2-addons-2/Cams-Newnigma2-oe2.0/)
+
