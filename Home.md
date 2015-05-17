@@ -92,6 +92,8 @@ Vítejte na CZSK-Wiki!
 **OSCam - zajímavá témata ze Streamboardu**
 * OSCam script collection [http://www.streamboard.tv/wbb2/thread.php?postid=542263](http://www.streamboard.tv/wbb2/thread.php?postid=542263)
 
+* [https://api-geek.com/oscam-cccam/](https://api-geek.com/oscam-cccam/)
+
 **Softcamy pro jednotlivé image**
 
 [Black Hole](http://www.tunisia-dreambox.info/vuplus/cams/Cam-BlackHole/)
