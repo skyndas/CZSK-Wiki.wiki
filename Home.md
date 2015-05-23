@@ -89,6 +89,9 @@ Vítejte na CZSK-Wiki!
 
 [http://linux-sat.tv/index.php/topic,13.0.html](http://linux-sat.tv/index.php/topic,13.0.html)
 
+**Radegast**
+[http://master.elant.cz/Sat/Dreambox/N%E1vod/co_kam_patri.txt](http://master.elant.cz/Sat/Dreambox/N%E1vod/co_kam_patri.txt)
+
 **OSCam - zajímavá témata ze Streamboardu**
 * OSCam script collection [http://www.streamboard.tv/wbb2/thread.php?postid=542263](http://www.streamboard.tv/wbb2/thread.php?postid=542263)
 
