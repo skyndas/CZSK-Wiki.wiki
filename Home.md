@@ -79,6 +79,8 @@ Vítejte na CZSK-Wiki!
 
 [Podporované typy karet](http://www.sat-universe.com/showthread.php?t=132040)
 
+[http://www.arhiva.exyusat.com/index.php/topic/46549-newcs-150-prijevod-by-mbox-sat-team/](http://www.arhiva.exyusat.com/index.php/topic/46549-newcs-150-prijevod-by-mbox-sat-team/)
+
 **Mbox**
 
 [https://www.zebradem.com/wiki/index.php?title=MBox](https://www.zebradem.com/wiki/index.php?title=MBox)
@@ -98,6 +100,10 @@ Vítejte na CZSK-Wiki!
 [http://master.elant.cz/Sat/Dreambox/N%E1vod/co_kam_patri.txt](http://master.elant.cz/Sat/Dreambox/N%E1vod/co_kam_patri.txt)
 
 [https://www.sat4all.com/forums/topic/125835-uitleg-radegast-instellingen/](https://www.sat4all.com/forums/topic/125835-uitleg-radegast-instellingen/)
+
+**Newcamd**
+
+[http://sharovoz.com/newcamd/](http://sharovoz.com/newcamd/)
 
 **OSCam - zajímavá témata ze Streamboardu**
 * OSCam script collection [http://www.streamboard.tv/wbb2/thread.php?postid=542263](http://www.streamboard.tv/wbb2/thread.php?postid=542263)
