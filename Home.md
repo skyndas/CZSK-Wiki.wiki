@@ -83,6 +83,8 @@ Vítejte na CZSK-Wiki!
 
 [https://www.zebradem.com/wiki/index.php?title=MBox](https://www.zebradem.com/wiki/index.php?title=MBox)
 
+[http://sateliti.info/archive/index.php/t-9620.html](http://sateliti.info/archive/index.php/t-9620.html)
+
 **WiCard**
 
 [http://www.satsupreme.com/showthread.php/141770-WiCard-Emu](http://www.satsupreme.com/showthread.php/141770-WiCard-Emu)
