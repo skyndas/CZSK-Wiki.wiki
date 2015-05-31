@@ -81,6 +81,8 @@ Vítejte na CZSK-Wiki!
 
 [http://www.arhiva.exyusat.com/index.php/topic/46549-newcs-150-prijevod-by-mbox-sat-team/](http://www.arhiva.exyusat.com/index.php/topic/46549-newcs-150-prijevod-by-mbox-sat-team/)
 
+[http://www.cssf.cz/showthread.php?39656-Nov%E9-verze-Mgcamdu-a-NewCS](http://www.cssf.cz/showthread.php?39656-Nov%E9-verze-Mgcamdu-a-NewCS)
+
 **Mbox**
 
 [https://www.zebradem.com/wiki/index.php?title=MBox](https://www.zebradem.com/wiki/index.php?title=MBox)
