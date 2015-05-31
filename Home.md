@@ -97,6 +97,8 @@ Vítejte na CZSK-Wiki!
 
 [http://master.elant.cz/Sat/Dreambox/N%E1vod/co_kam_patri.txt](http://master.elant.cz/Sat/Dreambox/N%E1vod/co_kam_patri.txt)
 
+[https://www.sat4all.com/forums/topic/125835-uitleg-radegast-instellingen/](https://www.sat4all.com/forums/topic/125835-uitleg-radegast-instellingen/)
+
 **OSCam - zajímavá témata ze Streamboardu**
 * OSCam script collection [http://www.streamboard.tv/wbb2/thread.php?postid=542263](http://www.streamboard.tv/wbb2/thread.php?postid=542263)
 
