@@ -85,6 +85,8 @@ Vítejte na CZSK-Wiki!
 
 [http://sateliti.info/archive/index.php/t-9620.html](http://sateliti.info/archive/index.php/t-9620.html)
 
+[http://www.sl-forums.com/forum/mbox/7154-howto-mbox.html](http://www.sl-forums.com/forum/mbox/7154-howto-mbox.html)
+
 **WiCard**
 
 [http://www.satsupreme.com/showthread.php/141770-WiCard-Emu](http://www.satsupreme.com/showthread.php/141770-WiCard-Emu)
