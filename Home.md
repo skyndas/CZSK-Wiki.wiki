@@ -103,6 +103,10 @@ Vítejte na CZSK-Wiki!
 
 [https://www.sat4all.com/forums/topic/125835-uitleg-radegast-instellingen/](https://www.sat4all.com/forums/topic/125835-uitleg-radegast-instellingen/)
 
+**Hypercamd**
+
+[http://www.tododream.com/foro/itgate/21877-hypercam-0-33-a.html](http://www.tododream.com/foro/itgate/21877-hypercam-0-33-a.html)
+
 **Newcamd**
 
 [http://sharovoz.com/newcamd/](http://sharovoz.com/newcamd/)
